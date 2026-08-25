@@ -178,23 +178,7 @@ builder.Services.AddScoped<ProductService>();
 
 De esta manera, cuando el `ProductService` solicita un `IProductRepository`, ASP.NET Core le proporciona automáticamente una instancia de `ProductRepository`.
 
-## Captura de endpoints funcionando
 
-Colocar aquí la captura tomada desde Swagger donde se observen los endpoints:
-
-- `GET /api/Products`
-- `GET /api/Products/{id}`
-
-Guardar la imagen dentro de la carpeta `docs` con el nombre:
-
-```text
-endpoints-funcionando.png
-```
-
-Después se puede mostrar en el README con:
-
-```markdown
-![Endpoints funcionando](docs/endpoints-funcionando.png)
 ```
 
 ## Pregunta de reflexión
