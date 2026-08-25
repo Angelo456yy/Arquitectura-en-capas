@@ -1,0 +1,13 @@
+@TiendaApi_HostAddress = http://localhost:5055
+
+### Consultar todos los productos
+GET {{TiendaApi_HostAddress}}/api/Products
+Accept: application/json
+
+### Consultar producto por ID
+GET {{TiendaApi_HostAddress}}/api/Products/1
+Accept: application/json
+
+### Producto inexistente
+GET {{TiendaApi_HostAddress}}/api/Products/999
+Accept: application/json

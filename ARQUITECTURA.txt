@@ -1,0 +1,18 @@
+ARQUITECTURA DEL PROYECTO
+
+ProductsController
+       |
+       v
+ProductService
+       |
+       v
+IProductRepository
+       |
+       v
+ProductRepository
+       |
+       v
+AppDbContext
+       |
+       v
+SQLite (tienda.db)

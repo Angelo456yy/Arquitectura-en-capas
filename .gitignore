@@ -1,0 +1,16 @@
+## .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+## Base de datos local generada al ejecutar
+*.db
+*.db-shm
+*.db-wal
+
+## Sistema operativo
+.DS_Store
+Thumbs.db
+!tienda.db
